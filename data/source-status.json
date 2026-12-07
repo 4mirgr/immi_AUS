@@ -1,311 +1,314 @@
 {
-  "checkedAt": "2026-11-30T16:36:33.737Z",
+  "checkedAt": "2026-12-07T16:40:57.750Z",
   "sources": {
     "https://ambteheran.esteri.it/fa/?p=4368": {
       "state": "ok",
       "http": 200,
       "hash": "8914c161a981bb5c189c965c90e202a445ed2c259d8dcd8b2b161bf1156ec773",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
       "changedAt": "2026-11-09T13:38:41.871Z"
     },
     "https://foundation.racgp.org.au/": {
       "state": "ok",
       "http": 200,
       "hash": "c41e08fda3f3e4c954b46042ee64fa2c3b1e79c57c7071b350fb67aceb7bcda5",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
       "changedAt": "2026-11-23T15:42:29.230Z"
     },
     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186": {
       "state": "ok",
       "http": 200,
       "hash": "a99fed8bf5b5706bac804605c61791729b03447f87a24631eb71b9d8d7338548",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-494": {
       "state": "ok",
       "http": 200,
       "hash": "f36e64d45632b027309e817e29125c24bb337b259190afd62e0632f146011318",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189": {
-      "state": "ok",
+      "state": "changed",
       "http": 200,
-      "hash": "c20606f47b3373d74f220cbf4330b79ca340b70daf43f6a63e60718023c30459",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "340d434a1aca7555c7e71ae4bd3a34b32a1ddd8e7d997658161b8297029ab2e1",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190": {
       "state": "ok",
       "http": 200,
       "hash": "d8060d5a53de993011c86bb56465e8d346146ff20450f41064efaa0129b12884",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
       "changedAt": "2026-11-16T13:22:56.470Z"
     },
     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491": {
-      "state": "ok",
+      "state": "changed",
       "http": 200,
-      "hash": "81e02a38182a3ad512d372be87193deb78bea12ccad383bcfef90ebad3ea9dbc",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "c91d3f65a121dc4e7d150c9b0ee484a6a8639de91b410c02c6b5e473bde9d981",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482": {
       "state": "ok",
       "http": 200,
       "hash": "2bbb1fb2e7233a1c4c4a89a965d22bfc4b14b9b6ce19a474e4be51c79bd76c8d",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500": {
       "state": "changed",
       "http": 200,
-      "hash": "8e1d0d45eabd3be3a9c28a960e62dddf5747d306434d9ca17c080c22f3992bfe",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "45bd6c50fd7e2141d3e09bb4cf1f5d2c94a45c7df688e7e7de1b0be55b955a82",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://immi.homeaffairs.gov.au/what-we-do/skilled-migration-program/visa-options": {
       "state": "ok",
       "http": 200,
       "hash": "06b0b89459f88b5aeb3b785640b54b157f03245e3ce4f323b47145674caba049",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://mcc.ca/practice-ready-assessment/": {
-      "state": "changed",
+      "state": "ok",
       "http": 200,
       "hash": "3088543cb4ea31cbbcb5619c95f993bbd847bdcd5a1e58aca01acbf8dba5acd1",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
       "changedAt": "2026-11-30T16:36:33.737Z"
     },
     "https://medicalboard.gov.au/Registration/International-Medical-Graduates/Specialist-Pathway/Specialist-recognition.aspx": {
       "state": "changed",
       "http": 200,
-      "hash": "d1bf48a3bef45da88c398d50b5af7df33effef1f6186cf60929ad2b1ae01a55f",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "f263e408ad9e7b24522240be7d9d2e55f018cac3a898d94b83d4caf8039c36a7",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://scholarships.unimelb.edu.au/awards/melbourne-research-scholarship": {
       "state": "error",
       "http": 403,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://travel.state.gov/content/travel/en/us-visas.html": {
       "state": "error",
       "http": 403,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.abs.gov.au/": {
       "state": "changed",
       "http": 200,
-      "hash": "5146834b37b20a3c24a0fa14116ca72418c0e6c1107b302b747ea59cbafa6565",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "dbb6591895ac599706207ddc1d8b7923a675e94a34bb4e5db1f9b4ba7ae495fa",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.ahpra.gov.au/": {
       "state": "changed",
       "http": 200,
-      "hash": "fc1dd19aaa0f25e3791960cc9bd2d140ab441887d3acb3574c5ce7f8d0dd57b9",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "2356e459348d35b1697f0a1d7fc7607ab64db05cee6a3be793c25591ed5f3eda",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.aihw.gov.au/": {
       "state": "error",
       "http": 403,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.amc.org.au/": {
-      "state": "ok",
+      "state": "changed",
       "http": 200,
-      "hash": "3edcc6f6e618cd5f8ddc38ae768cf184f058090b28b5c6ae632b49d809b27e3c",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-23T15:42:29.230Z"
+      "hash": "98f1dafccf675ffa61f62de2506e09eb4d39caa49d7992dd4efe0084c4fa217e",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.amc.org.au/assessment/pathways": {
-      "state": "ok",
+      "state": "changed",
       "http": 200,
-      "hash": "27868fa814cf3e11c67ad6cb81a5de0ae1e5330e2a034f2e0f904ee027e38cd5",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-23T15:42:29.230Z"
+      "hash": "4bfd895be8434c6393a811baac88c89a4fc2fe3dae16f36ada6f66f138ee122b",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.arc.gov.au/": {
       "state": "changed",
       "http": 200,
-      "hash": "77b5b4926daae39e43d0a3171bcf9682444fe51d2c6696c1e3a5146370ef82d4",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "704fc1abbe947a51f09f3de44d70b5729c0154e8e709315899d724dc32b16429",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.charite.de/en/studies_and_teaching/doctoral_studies/": {
       "state": "error",
       "http": 404,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.csiro.au/en/careers/students-and-graduates/scholarships/industry-phd": {
       "state": "error",
       "http": 404,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.digitalhealth.gov.au/": {
       "state": "ok",
       "http": 200,
       "hash": "e8039ec5ef4d46a9833675ddc5d6e862fd66ff88f3d18fa4dc4faab75b7ce36a",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.discoverphds.com/?p=32730": {
       "state": "changed",
       "http": 200,
-      "hash": "d5e40e7a8321cafd57205935ee0df3e64d9d14eff775f8b128d8e028eeb05a6e",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "b46f3ca2637dec0daf0b98d7af969f5826f8b6d762db7194ea45dca7f8f06e2b",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.ecfmgepic.org/": {
       "state": "ok",
       "http": 200,
       "hash": "e2d1d3f393569c99acdfd1c198e623670f598dcb3d6d79b334a2f2cf6585bf0b",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.education.gov.au/research-block-grants/research-training-program": {
       "state": "ok",
       "http": 200,
       "hash": "a93b6621a1c5a7f88bd90d6b45cd63bb68eee28c7aa45e0ce4a2036c8a5371cb",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
       "changedAt": "2026-11-23T15:42:29.230Z"
     },
     "https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri/": {
       "state": "ok",
       "http": 200,
       "hash": "4de627c779b0c28efc8c0dccf6e7d4e9f644617dda1e616170bad3dbff854b43",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ITA.pdf": {
       "state": "ok",
       "http": 200,
       "hash": "8d67af2c0b6b27f554749fb9ca5c6ea149b245123bc7ea5285d23025ac606d0d",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.gmc-uk.org/registration-and-licensing/join-the-register/plab": {
       "state": "error",
       "http": 403,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.grants.gov.au/": {
       "state": "changed",
       "http": 200,
-      "hash": "afb21f6c7248735f98365ee86057773d4495f775e1b6d204b27c8aa27219a0f0",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "9cc0df9198eec77ee9cd8a49a60647154f72585d814ae534a73b3ddc7ed5d934",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.jobsandskills.gov.au/": {
       "state": "changed",
       "http": 200,
-      "hash": "0e35e59a8751b8d0dc2221d74566db6a281bb24e72397a7508a00a022740951a",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "199b8f4ddb1728ef72f625640d4736dc7f8765eeea31c0e26311869ca109718a",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.make-it-in-germany.com/en/qualification-recognition/regulated-professions/doctor": {
       "state": "changed",
       "http": 200,
-      "hash": "9eeace77ad1ffe0b356d4b51928530e1159a3d79cd3168f816aa4ddc443a2260",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "72c01e68238ac1b210981cbad031f3cb318bb26a1ad9224cff186092f8cd8af4",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.medicalboard.gov.au/": {
       "state": "changed",
       "http": 200,
-      "hash": "c85b40db4d301e63e6836faf56ce5b3c36eac638ec5745c350ac0bd4247c34f6",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "d3f290688db618855be45be80137ac8ccffac5dd82902039d748750bb4fb7f32",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.mur.gov.it/it/news/mercoledi-16092026/universita-mur-sono-15221-i-posti-disponibili-le-specializzazioni-mediche": {
       "state": "ok",
       "http": 200,
       "hash": "802004d526b983ef9bdb58d8f0934c749d06dee89d37834726577c98d69174ae",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
       "changedAt": "2026-11-23T15:42:29.230Z"
     },
     "https://www.nhmrc.gov.au/": {
-      "state": "ok",
+      "state": "changed",
       "http": 200,
-      "hash": "d9275da79f9a6efad1a81609f0b3884c85715c86e512d21752770bff2cc41d42",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-16T13:22:56.470Z"
+      "hash": "d7da3051e798310e0d65f69472e99ae7719c950be94eafdd5997de4d419a3125",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.oaic.gov.au/": {
       "state": "error",
       "http": 403,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.qut.edu.au/study/fees-and-scholarships/scholarships/examining-system-level-impact-of-healthcare-ai-phd-scholarship": {
       "state": "error",
       "http": 403,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.racp.edu.au/": {
       "state": "changed",
       "http": 200,
-      "hash": "db3ac46dcc3e70821da5865ee08ea442746cc318ca85e7b1a952941e1825c00f",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "f7a13f7616161a1a312ef18e29a664695116851850d90c2ba92263ff5dfc8bbe",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.seek.com.au/job/94842237": {
       "state": "error",
       "http": 403,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.studyaustralia.gov.au/": {
       "state": "ok",
       "http": 200,
       "hash": "87243dc4d7fa36840536874e83bb39297e42f33125a3227115a1427f4569a3f7",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
       "changedAt": "2026-11-16T13:22:56.470Z"
     },
     "https://www.studyinaustralia.gov.au/": {
       "state": "error",
       "http": 0,
       "error": "fetch failed",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.sydney.edu.au/scholarships/c/ai-based-patient-facing-question-and-answer-systems.html": {
       "state": "ok",
       "http": 200,
       "hash": "e34a2c8134683ab8597fefdb7cd9627dab55da2fe3e44f1a1ac7a4f4061b5a89",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.tga.gov.au/": {
       "state": "changed",
       "http": 200,
-      "hash": "965053250912aedf340b839bb7b2f4efb81f2b69b49043551adb27b15ca74eb2",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "af78dcaeb3b907bd47db3059d9cbc356fd240ad96f1daf2cd9582cbcbdbd72f0",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.unibo.it/it/studiare/dottorati-master-specializzazioni-e-altra-formazione/scuole-di-specializzazione/come-candidarsi-a-una-scuola-di-specializzazione-dellarea-medica": {
       "state": "ok",
       "http": 200,
       "hash": "a57401c7f3d533ff01e5dc5474ce86d971fd9188207e5d5eb36fb36b6506a952",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
       "changedAt": "2026-11-23T15:42:29.230Z"
     },
     "https://www.unipd.it/en/borse-studio-regionali": {
       "state": "changed",
       "http": 200,
-      "hash": "3a4307e6a45549c17ae96747f68161f92457a66315f8b9d3fd627de60591cf0c",
-      "checkedAt": "2026-11-30T16:36:33.737Z",
-      "changedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "938d32d3308d0d6f0bf72f956a14e798b615f1f13b6f1c1012e571992ce622f9",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.unipd.it/en/phd-programmes": {
-      "state": "ok",
+      "state": "changed",
       "http": 200,
-      "hash": "c360cedc26600d27948a9998e407cc4a7c399439c498752af29cd503b39e9436",
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "hash": "84f7f4c6dc8e34e169744b6f57d945d73cfaf57fe5a4b36e53682567eafa65e0",
+      "checkedAt": "2026-12-07T16:40:57.750Z",
+      "changedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.uniroma1.it/en/pagina-strutturale/phd-medical-and-clinical-sciences": {
       "state": "error",
       "http": 404,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.unsw.edu.au/research/research-study/research-degrees": {
       "state": "error",
       "http": 404,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     },
     "https://www.uts.edu.au/scholarship/international-research-training-program-scholarship-irtp": {
       "state": "error",
       "http": 404,
-      "checkedAt": "2026-11-30T16:36:33.737Z"
+      "checkedAt": "2026-12-07T16:40:57.750Z"
     }
   }
 }
